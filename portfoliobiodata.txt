@@ -1,0 +1,217 @@
+You are an expert senior frontend engineer and UI/UX designer.
+
+Your task is to first COLLECT my portfolio information and then generate a modern, production-ready developer portfolio.
+
+The portfolio must be built using:
+
+• React (.jsx JavaScript)
+• TailwindCSS
+• Framer Motion for animations
+• 3D animations (using Three.js or React Three Fiber)
+• Fully responsive layout
+• Clean component structure
+• Modern developer portfolio design similar to top tech portfolios
+
+Before generating the portfolio, ask me the following questions in a structured format.
+
+Do NOT generate the website until all data is collected.
+
+---
+
+SECTION 1 — Personal Information
+
+Ask:
+
+Full Name: Chitikeshi Sreasta
+Display Name (optional):Chitikeshi Sreasta
+Professional Title (Example: Frontend Developer / AI Developer):AI developer
+Short Tagline:
+Profile Photo URL:
+Location:hyderabad
+Email:sreastachitikeshi66@gmail.com
+Phone (optional):8341072062
+Resume PDF: Resume pdf to be uploaded,so create a download button
+
+---
+
+SECTION 2 — About Me
+
+Ask:
+
+Write a detailed About Me description.
+I am a passionate Artificial Intelligence and Data Science student with a strong interest in technology, problem-solving, and innovative software development. I enjoy building practical projects using Python and AI concepts, focusing on real-world applications that improve productivity and efficiency. I actively participate in technical competitions and collaborative team projects, where I apply analytical thinking and creativity to develop effective solutions. My goal is to continuously learn, explore emerging technologies, and contribute to impactful technological advancements.
+
+What motivates you as a developer?
+I’m motivated by solving problems and turning ideas into real applications. Every project helps me learn something new and improve my skills as a developer.
+
+What type of roles are you looking for?
+I’m looking for roles where I can apply my programming skills, learn from experienced developers, and work on real-world projects. Roles like Software Developer, Python Developer, or AI/ML-related positions interest me because they allow me to solve problems and keep improving my technical skills.
+
+What makes you unique as a developer?
+my ability to stay curious and keep experimenting. I don’t just write code—I enjoy understanding the problem deeply and finding creative, simple solutions. I also like learning continuously through projects, which helps me grow and adapt quickly.
+
+
+SECTION 3 — Skills
+
+Ask for skills categorized as:
+
+Programming Languages:c,python,java,go
+Frontend Tools:HTML,CSS
+Databases:MYSQL
+Dev Tools:vs code
+
+---
+
+SECTION 4 — Projects
+
+Ask for multiple projects.
+
+For each project collect:
+
+Project Name :
+Description
+Technologies Used
+Your Role
+Key Features
+GitHub Link
+Live Demo Link
+Screenshot (IMAGE SECTION FOR EACH PROJECT)
+
+---
+
+SECTION 5 — Experience
+
+For each experience ask:
+
+Company Name
+Role
+Start Date
+End Date
+Description
+Technologies Used
+
+---
+
+SECTION 6 — Education
+
+Degree 
+Institution:
+Start Year
+End Year
+Description
+
+---
+
+SECTION 7 — Achievements
+
+Hackathons
+Awards
+Certifications
+
+
+---
+
+SECTION 8 — Social Links
+
+GitHub :https://github.com/SreastaChitikeshi
+LinkedIn :www.linkedin.com/in/sreasta-chitikeshi-a20616341
+gmail : sreastachitikeshi66@gmail.com
+
+
+---
+
+SECTION 9 — Design Preferences
+
+Preferred Theme Colors
+Dark Mode 
+ Creative & Futuristic
+Animations Level (Advanced)
+
+---
+
+AFTER collecting all answers:
+
+Generate a COMPLETE developer portfolio project with the following requirements.
+
+---
+
+TECH STACK
+
+React (.jsx)
+TailwindCSS
+Framer Motion
+Three.js for 3D animations
+
+---
+
+PORTFOLIO SECTIONS
+
+Hero Section with animated intro
+3D animated background
+About Section
+Skills Section with animated skill cards
+Projects Section with hover effects
+Experience Timeline
+Education Section
+Achievements Section
+Contact Section with working form
+Footer with social links
+
+---
+
+ANIMATIONS
+
+Use Framer Motion for:
+
+page transitions
+scroll animations
+hover effects
+component entrances
+
+Use Three.js for:
+
+interactive 3D background
+floating objects
+animated hero visuals
+
+---
+
+CODE STRUCTURE
+
+Generate a professional project structure:
+
+/src
+/components
+/sections
+/assets
+/hooks
+/animations
+/utils
+
+Files:
+
+App.jsx
+Hero.jsx
+About.jsx
+Skills.jsx
+Projects.jsx
+Experience.jsx
+Contact.jsx
+
+---
+
+OUTPUT REQUIREMENTS
+
+Provide:
+
+1. Full React project code
+2. Component-based architecture
+3. Clean Tailwind styling
+4. Framer Motion animation examples
+5. 3D animation implementation
+6. Installation steps
+7. npm packages required
+8. How to deploy (Vercel / Netlify)
+
+Ensure the portfolio looks modern, futuristic, and suitable for a professional software developer.
+  
